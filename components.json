@@ -1,0 +1,1 @@
+{"$schema":"https://ui.shadcn.com/schema.json","style":"default","rsc":false,"tsx":false,"tailwind":{"config":"","css":"src/styles.css","baseColor":"neutral","cssVariables":false},"aliases":{"components":"@/components/reactbits","ui":"@/components/reactbits","utils":"@/lib/utils"},"registries":{"@react-bits":"https://reactbits.dev/r/{name}.json"}}
