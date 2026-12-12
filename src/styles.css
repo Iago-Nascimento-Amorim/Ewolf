@@ -1,8 +1,9 @@
+@font-face{font-family:'Good Timing';src:url("https://db.onlinewebfonts.com/t/c108d9f65bbf96412a067336eb5934d3.woff2") format("woff2"),url("https://db.onlinewebfonts.com/t/c108d9f65bbf96412a067336eb5934d3.woff") format("woff"),url("https://db.onlinewebfonts.com/t/c108d9f65bbf96412a067336eb5934d3.ttf") format("truetype");font-weight:400;font-display:swap}
 
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--g:#119e41;--n:#00ff56}
 html,body{width:100%;height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;color:#fff;background:url(/images/fundo.jpg) center/cover no-repeat,#119e41}
-h1,h2,.ant{font-family:'Antonio',sans-serif;font-weight:700}
+h1,h2,.ant{font-family:'Good Timing',sans-serif;font-weight:700}
 .sec{position:absolute;top:50%;left:50%;width:82vw;height:82vh;height:82dvh;margin:-41vh 0 0 -41vw;margin-top:-41dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 6vw;background:#000;overflow:hidden;border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.55);will-change:transform;transition:border-radius .95s cubic-bezier(.16,1,.3,1),opacity .95s cubic-bezier(.16,1,.3,1),filter .95s cubic-bezier(.16,1,.3,1)}
 .sec.is-focused{width:100vw;height:100vh;height:100dvh;margin:-50vh 0 0 -50vw;margin-top:-50dvh;border-radius:0;opacity:1}.sec.is-orbiting{opacity:.72}
 .viewport{width:100vw;height:100vh;height:100dvh;perspective:1500px;perspective-origin:50% 50%;overflow:hidden}
@@ -19,7 +20,7 @@ p.t{max-width:540px;font-size:clamp(.88rem,1.1vw,1.05rem);line-height:1.5}
 #burger.x i{background:#999!important;transform:none!important}
 #burger.x i:nth-child(1){top:16px;transform:rotate(18deg)!important}#burger.x i:nth-child(2){opacity:0}#burger.x i:nth-child(3){top:16px;transform:rotate(-18deg)!important}
 #anc{position:fixed;left:2vw;top:50%;transform:translateY(-50%);z-index:70;display:flex;flex-direction:column}
-#anc a{font-family:'Antonio';font-weight:700;color:#9a9a9a;text-decoration:none;font-size:clamp(.85rem,1.3vw,1.2rem);line-height:1.45;padding-left:12px;border-left:4px solid #9a9a9a;cursor:pointer;white-space:nowrap;transition:all .45s cubic-bezier(.22,1,.36,1)}
+#anc a{font-family:'Good Timing',sans-serif;font-weight:700;color:#9a9a9a;text-decoration:none;font-size:clamp(.85rem,1.3vw,1.2rem);line-height:1.45;padding-left:12px;border-left:4px solid #9a9a9a;cursor:pointer;white-space:nowrap;transition:all .45s cubic-bezier(.22,1,.36,1)}
 #anc a b{display:inline-block;margin-right:.6em;font-weight:700}
 #anc a:hover{color:#fff}#anc.lt a:hover{color:#000}
 #anc a.on{color:var(--g);font-size:clamp(1rem,1.6vw,1.45rem);border-left-color:var(--n);padding-left:16px}
@@ -58,11 +59,11 @@ svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:2}
 /* menu */
 #menu{position:fixed;inset:0;z-index:40;background:radial-gradient(ellipse at 50% 40%,#0d6b2e,#02150a);opacity:0;pointer-events:none;transition:opacity .6s;display:flex;flex-direction:column;justify-content:center;padding:0 max(8vw,24vw) 0 max(8vw,32vw)}
 #menu.on{opacity:1;pointer-events:auto}
-#menu h1{font-size:clamp(1.9rem,3.8vw,3rem);margin-bottom:2rem}#menu h3{font-family:'Antonio';font-size:clamp(1.3rem,2.2vw,1.8rem);margin:1.2rem 0 .8rem}
+#menu h1{font-size:clamp(1.9rem,3.8vw,3rem);margin-bottom:2rem}#menu h3{font-family:'Good Timing',sans-serif;font-size:clamp(1.3rem,2.2vw,1.8rem);margin:1.2rem 0 .8rem}
 .lk{color:var(--n);font-weight:700;font-size:1rem;text-decoration:underline;display:inline-block;margin-bottom:.4rem;transition:color .3s;cursor:pointer;background:none;border:0;font-family:inherit}
 #ps{text-decoration:none}
 #lang{display:flex;gap:2rem;align-items:baseline;margin-top:2.4rem}
-#lang span{font-family:'Antonio';font-weight:700;color:#999;font-size:1.3rem;cursor:pointer;transition:all .4s}#lang span.on{color:#fff;font-size:1.9rem}
+#lang span{font-family:'Good Timing',sans-serif;font-weight:700;color:#999;font-size:1.3rem;cursor:pointer;transition:all .4s}#lang span.on{color:#fff;font-size:1.9rem}
 #toast{position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);background:#111;border:1px solid var(--n);padding:14px 22px;border-radius:8px;z-index:90;opacity:0;pointer-events:none;transition:all .4s}#toast.on{opacity:1;transform:translate(-50%,0)}
 @media(max-width:800px){#menu{padding:90px 8vw 0}}
 
@@ -111,3 +112,6 @@ p.t,#s3 p{font-size:clamp(.95rem,4.3vw,1.2rem);line-height:1.5;max-width:90vw}
 #cv{filter:brightness(1.1)}
 
 :root{color-scheme:only light}
+
+/* Good Timing só tem peso regular */
+h1,h2,h3,#anc a,#lang span{font-weight:400;font-synthesis:none}#anc a b{font-weight:400}
